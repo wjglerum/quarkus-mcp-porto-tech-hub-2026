@@ -12,7 +12,10 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <quarkus.platform.artifact-id>quarkus-bom</quarkus.platform.artifact-id>
         <quarkus.platform.group-id>io.quarkus.platform</quarkus.platform.group-id>
-        <quarkus.platform.version>4.0.1</quarkus.platform.version>
+        <!-- Stays on Quarkus 3.x: quarkus-mcp-server 2.1.0 (latest release) is built
+             against Quarkus 3.40 / Jackson 2 and fails on Quarkus 4 (Jackson 3).
+             Move to Quarkus 4 once a Quarkus 4 compatible quarkus-mcp-server is released. -->
+        <quarkus.platform.version>3.40.1.2</quarkus.platform.version>
         <quarkus-mcp-server.version>2.1.0</quarkus-mcp-server.version>
         <skipITs>true</skipITs>
         <surefire-plugin.version>3.6.1</surefire-plugin.version>
