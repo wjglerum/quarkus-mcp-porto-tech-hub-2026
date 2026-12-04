@@ -9,7 +9,7 @@ Part of a three-app monorepo. See `../README.md` for the architecture and
 
 ## Stack
 
-- Quarkus 3.x on Java 25
+- Quarkus 4.x on Java 25
 - REST (Reactive) + Jackson
 - Hibernate ORM with Panache, PostgreSQL via Dev Services
 - OIDC bearer-only (Keycloak via Dev Services, shared realm at
